@@ -4,7 +4,7 @@
 
 ### Engenheira de Software · Designer
 
-Portfólio pessoal com projetos acadêmicos e pessoais de desenvolvimento de software — do backend ao frontend.
+Portfólio profissional com projetos acadêmicos e pessoais de desenvolvimento de software — do backend ao frontend.
 
 [![Site](https://img.shields.io/badge/🌐_Site_no_ar-beatrizjoliveira.github.io-2f4bff?style=for-the-badge)](https://beatrizjoliveira.github.io/beatrizjoliveira-site/)
 [![GitHub](https://img.shields.io/badge/GitHub-beatrizjoliveira-16181d?style=for-the-badge&logo=github)](https://github.com/beatrizjoliveira)
